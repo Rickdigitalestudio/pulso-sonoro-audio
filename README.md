@@ -1,21 +1,21 @@
-# Pulso Sonoro Áudio — landing-loja conceito
+# Pulso Sonoro Áudio — Site 3D 360° com scroll
 
-Landing-loja **escura neon de headphones**, inspirada na referência 0030 do plano de sites do Estúdio Rick Digital. Marca, textos, produtos, especificações e preços são próprios e de **demonstração** (conceito/modelo).
+Headphones com cancelamento de ruído, bateria longa e acabamento neon. Configure modelo e cor, compare especificações e monte a sacola.
 
-**URL prevista:** https://rickdigitalestudio.github.io/pulso-sonoro-audio/
+**🔗 Site ao vivo:** https://rickdigitalestudio.github.io/pulso-sonoro-audio/
 
-## O que funciona
-- Configurador real: 3 modelos × 5 cores × 3 extras — a ilustração SVG, as especificações e o preço demo mudam na hora
-- Vitrine de 8 fones demo com filtros por formato (over-ear/on-ear/in-ear/gaming), busca sem acento e ordenação (preço/bateria)
-- Comparador lado a lado de 2 modelos, com vencedor assinalado por item
-- Equalizador visual com 5 presets e 8 faixas arrastáveis
-- Sacola lateral (gaveta): quantidades, remover, frete demo (grátis acima de R$ 499) e total; finalizar pelo WhatsApp (11) 98942-6415 com resumo
-- Premium: hero com profundidade/tilt 3D, brilho que atravessa o palco e os cards, equalizador animado, reveal ao rolar, microinterações nos botões; tudo respeita `prefers-reduced-motion`
+## A experiência
 
-## Estrutura
-- `index.html` — ficheiro único autocontido (CSS+JS inline, produtos em SVG, sem imagens externas)
-- `cover.svg` — capa 1200×630 (og:image / card do portfólio)
-- `sitemap.xml`, `robots.txt`
+Diorama 3D em corte atrás de toda a página: arraste para girar 360°, role a página e a câmera voa para o ponto certo de cada seção. Hotspots numerados, pontinhos de navegação, barra de progresso e Tour 3D guiado — tudo pensado primeiro para o celular.
 
-Conceito criado pelo **Estúdio Rick Digital — Sites que Vendem**.
-Portfólio: https://rickdigitalestudio.github.io/profissional-rickdutra/
+## Recursos
+
+Configurador de headphones, 8 fones, comparador e sacola de compras. Conteúdo preservado do site original, com painéis bem opacos para leitura em qualquer ângulo da câmera.
+
+## Tecnologia
+
+HTML, CSS e JavaScript com Three.js (WebGL), SEO técnico completo (canonical, Open Graph, Twitter Cards, JSON-LD, robots.txt e sitemap.xml) e fallback fotográfico se o WebGL não estiver disponível.
+
+---
+
+Criado pelo **Estúdio Rick Digital — Sites que Vendem** · WhatsApp [(11) 98942-6415](https://wa.me/5511989426415) · [Portfólio](https://rickdigitalestudio.github.io/profissional-rickdutra/)
